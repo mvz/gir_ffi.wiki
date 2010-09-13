@@ -1,7 +1,5 @@
-Welcome to the ruby-gir-ffi wiki!
-
 Ruby-GIR-FFI will be a Ruby-FFI-based binding to the GObjectIntrospection API. Using GObjectIntrospection should make it possible to always have up-to-date Ruby bindings for Gtk+ and related libraries.
 
-Right now, there is a proof-of-concept test program demonstrating that it is possible to use Ruby-FFI to interface Ruby with Gtk+, and a similar test program exploring the GObjectIntrospaction API.
+Right now, there is a proof-of-concept test program demonstrating that it is possible to use "Ruby-FFI":http://wiki.github.com/ffi/ffi to interface Ruby with "Gtk+":http://www.gtk.org/, and a similar test program exploring the "GObjectIntrospection":http://live.gnome.org/GObjectIntrospection API.
 
 Pull Requests Welcome!
