@@ -4,5 +4,7 @@ Given up to date introspection information, GirFFI generates bindings for any GO
 
 ### Multi-threaded applications
 Let the GLib/GTK systems set the idle loops for a snappy, responsive UI:
-    GLib.idle_add GLib::PRIORITY_DEFAULT_IDLE, Proc.new{Thread.pass; true}, nil, nil
+
+   ``GLib.idle_add GLib::PRIORITY_DEFAULT_IDLE, Proc.new{Thread.pass; true}, nil, nil``
+
 Without this line before `GTK.main`, `^C` will not halt the program, and other `Thread.new{...}` will never run.
