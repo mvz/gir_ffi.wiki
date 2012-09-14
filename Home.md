@@ -2,6 +2,9 @@ GirFFI is a Ruby-FFI-based binding to the GObjectIntrospection API. Using GObjec
 
 Given up to date introspection information, GirFFI generates bindings for any GObject based library automatically.
 
+* [[Tips]]
+* [[Debian Package]]
+
 ### Multi-threaded applications
 Let the GLib/GTK systems set the idle loops for a snappy, responsive UI:
 
