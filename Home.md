@@ -5,4 +5,5 @@ Given up to date introspection information, GirFFI generates bindings for any GO
 * [[Tips]]
   * [[Gdk::Color]]
   * [[Multi-threaded applications]]
+  * [[Exceptions in Callbacks]]
 * [[Debian Package]]
