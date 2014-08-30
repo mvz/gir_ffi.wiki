@@ -32,3 +32,5 @@ Gtk.main
 ```
 
 See also issue [#141 in FFI](https://github.com/ffi/ffi/issues/141),and issue [#40 in GirFFI](https://github.com/mvz/ruby-gir-ffi/issues/40).
+
+Adding `Thread.abort_on_exception` has no effect.
