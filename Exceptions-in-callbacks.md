@@ -1,3 +1,5 @@
+**Note: Support for automatically breaking out of the event loop on exceptions has been added to this gem in master and should be part of the 0.9.0 release.**
+
 If callbacks are run from a separate C thread, any exceptions raised will not be propagated to Ruby. Therefore, it may seem the callbacks are just not doing anything. In such cases, it is helpful to add an exception handler inside the callback, even just to print the exception. Note that this is is a special case, and exceptions will mostly be propagated up to the Ruby method triggering the callback.
 
 Here is an example taken from issue [#10 in GirFFI-Gtk](https://github.com/mvz/gir_ffi-gtk/issues/10):
